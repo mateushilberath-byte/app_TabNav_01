@@ -1,0 +1,116 @@
+[
+    {
+        "id": 1,
+        "name": "Carlinhos",
+        "dep": "Ecologia",
+        "Pay": "2.050 R$"
+    },
+    {
+        "id": 2,
+        "name": "João",
+        "dep": "T.I",
+        "Pay": "3.150 R$"
+    },
+    {
+        "id": 3,
+        "name": "Maria",
+        "dep": "R.H",
+        "Pay": "3.460 R$"
+    },
+    {
+        "id": 4,
+        "name": "Lucas",
+        "dep": "Ecologia",
+        "Pay": "1.500 R$"
+    },
+    {
+        "id": 5,
+        "name": "Ana",
+        "dep": "Marketing",
+        "Pay": "2.800 R$"
+    },
+    {
+        "id": 6,
+        "name": "Pedro",
+        "dep": "T.I",
+        "Pay": "4.200 R$"
+    },
+    {
+        "id": 7,
+        "name": "Juliana",
+        "dep": "Financeiro",
+        "Pay": "3.900 R$"
+    },
+    {
+        "id": 8,
+        "name": "Mateus",
+        "dep": "Ecologia",
+        "Pay": "1.850 R$"
+    },
+    {
+        "id": 9,
+        "name": "Beatriz",
+        "dep": "R.H",
+        "Pay": "3.100 R$"
+    },
+    {
+        "id": 10,
+        "name": "Rodrigo",
+        "dep": "Vendas",
+        "Pay": "2.500 R$"
+    },
+    {
+        "id": 11,
+        "name": "Camila",
+        "dep": "Marketing",
+        "Pay": "3.250 R$"
+    },
+    {
+        "id": 12,
+        "name": "Gabriel",
+        "dep": "T.I",
+        "Pay": "5.000 R$"
+    },
+    {
+        "id": 13,
+        "name": "Larissa",
+        "dep": "Jurídico",
+        "Pay": "4.800 R$"
+    },
+    {
+        "id": 14,
+        "name": "Bruno",
+        "dep": "Logística",
+        "Pay": "2.300 R$"
+    },
+    {
+        "id": 15,
+        "name": "Amanda",
+        "dep": "Financeiro",
+        "Pay": "4.150 R$"
+    },
+    {
+        "id": 16,
+        "name": "Felipe",
+        "dep": "Ecologia",
+        "Pay": "2.100 R$"
+    },
+    {
+        "id": 17,
+        "name": "Letícia",
+        "dep": "R.H",
+        "Pay": "2.950 R$"
+    },
+    {
+        "id": 18,
+        "name": "Rafael",
+        "dep": "Vendas",
+        "Pay": "2.750 R$"
+    },
+    {
+        "id": 19,
+        "name": "Sofia",
+        "dep": "Diretoria",
+        "Pay": "7.500 R$"
+    }
+]

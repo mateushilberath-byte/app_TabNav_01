@@ -1,20 +1,21 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from "react";
+import Home from "./src/ui/Home";
+import List from "./src/ui/List";
+import Contactus from "./src/ui/Contactus";
+import { NavigationContainer } from "@react-navigation/native";
+import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
+import { MaterialIcons } from "@expo/vector-icons";
 
 export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+  const tab = createBottomTabNavigator();
+  return(
+   <NavigationContainer>
+    <tab.Navigator screenOptions={{tabBarActiveBackgroundColor: 'green', 
+      tabBarActiveTintColor: 'black', tabBarLabelPosition: 'beside-icon', tabBarLabelStyle: {fontSize: 20}}}>
+      <tab.Screen name="Home" component={Home}/>
+      <tab.Screen name="List" component={List} options={{tabBarIcon:()=>(<MaterialIcons name='home' size={20} color={'blue'}/>)}}/>
+      <tab.Screen name="Contact" component={Contactus}/>
+    </tab.Navigator>
+   </NavigationContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
